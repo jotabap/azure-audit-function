@@ -1,0 +1,13 @@
+# Azure Functions for Python Packages
+azure-functions>=1.11.0
+# Comentando azure-functions-worker temporalmente debido a problemas de compilación
+# azure-functions-worker>=1.0.0
+
+# Additional dependencies for audit functionality
+azure-storage-blob>=12.0.0
+azure-identity>=1.12.0
+azure-ai-formrecognizer==3.3.0
+azure-core==1.30.0
+openai==1.35.0
+pandas==2.2.2
+openpyxl==3.1.5
